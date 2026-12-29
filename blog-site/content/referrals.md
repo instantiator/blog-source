@@ -60,13 +60,20 @@ div.offer span.headline {
     </div>
   </a>
 
-<a href="https://clk.omgt1.com/?PID=32478&AID=2353495&UID=5076047b-1da6-45bb-9b9b-1bef1b92425b" target="_blank">
+  <a href="https://clk.omgt1.com/?PID=32478&AID=2353495&UID=5076047b-1da6-45bb-9b9b-1bef1b92425b" target="_blank">
     <div class="offer">
       <span class="headline">Get a £20 Amazon gift card</span><br/>
       with Agria Pet Insurance
     </div>
   </a>
   
+
+  <a href="https://claude.ai/referral/7cKEBkHQMQ" target="_blank">
+    <div class="offer">
+      <span class="headline">A week of Claude</span><br/>
+      This guest pass grants you[^cpu] a week of Claude Pro usage.
+    </div>
+  </a>
 
 </div>
 
@@ -102,3 +109,5 @@ This is a personal recommendation[^jj].
 > The folks at Jack &amp; Jill have built a genuinely impressive and helpful tool that supports applicants and people looking for work. It finds roles that are a good match for your skills, far better than keyword matches, and they offer an end-to-end service to support all your applications. I found the interview preparation tools particularly helpful. It researched organisations and roles, held mock interviews, and discussed my answers - pointing out where they matched each organisation's expectations. The tool also offered good, actionable, career advice.
 
 [^jj]: NB. If Jack and Jill are able to find you work, I'll also receive a proportion of the hiring fee. I would have recommended them anyway, and have done before to friends looking for new roles.
+
+[^cpu]: NB. Full disclosure - I also get £10 credit.
